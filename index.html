@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the language of fragrance through 500 English–Chinese terms, their contexts, and their connections.">
+  <meta name="theme-color" content="#314d43"><title>SCENTence — When scent meets sentence</title>
+  <link rel="icon" href="assets/botanical.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+  <script defer src="data/corpus.js"></script><script defer src="data/codebook.js"></script><script defer src="core.js"></script><script defer src="network.js"></script><script defer src="cloud.js"></script><script defer src="sankey.js"></script><script defer src="report.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header><a class="wordmark" href="?" aria-label="SCENTence home"><span>SCENT</span><span>ence</span><svg class="perfume-mark" aria-hidden="true" focusable="false" width="22" height="26" viewBox="0 0 24 28" style="margin-left:10px;vertical-align:-3px" fill="none"><rect x="8" y="1.5" width="8" height="5" rx="1" fill="#355e4e"/><path d="M9 6.5v3h6v-3" stroke="#947947" stroke-width="1.4"/><rect x="4.5" y="9.5" width="15" height="16" rx="3" fill="#eef1e7" stroke="#947947" stroke-width="1.4"/><rect x="7.5" y="15" width="9" height="6" rx="1" fill="#fff" stroke="#a6b79c" stroke-width="1"/></svg><svg class="pen-mark" aria-hidden="true" focusable="false" width="23" height="26" viewBox="0 0 24 28" fill="none"><g transform="rotate(25 12 14)"><rect x="9" y="2" width="6" height="14" rx="2" fill="#355e4e"/><path d="M9 6h6M9 15h6" stroke="#b6a06c" stroke-width="1.4"/><path d="m9 17 3 9 3-9Z" fill="#eee8f2" stroke="#947947" stroke-width="1.2"/><path d="M12 19v7" stroke="#795d88"/><circle cx="12" cy="19" r="1" fill="#795d88"/></g></svg></a>
+    <nav aria-label="Main navigation"><a href="?view=corpus" data-view="corpus" data-i18n="corpus">Corpus</a><a href="?view=visuals" data-view="visuals" data-i18n="visuals">Visuals</a><a href="?view=review" data-view="review" data-i18n="review">Human Review</a><a href="?view=codebook" data-view="codebook" data-i18n="codebook">Codebook</a><a href="?view=report" data-view="report" data-i18n="report">Learning Report</a><a href="?view=ai" data-view="ai" data-i18n="ai">AI Use</a></nav>
+    <div id="language" class="language-switch" role="group" aria-label="Interface language"><button type="button" data-language="en" lang="en" aria-pressed="true">EN</button><span aria-hidden="true">/</span><button type="button" data-language="zh" lang="zh-Hant" aria-pressed="false">繁體中文</button></div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="hero-heading"><p class="eyebrow" data-i18n="eyebrow">A BILINGUAL FRAGRANCE CORPUS</p><h1><span>SCENT</span><span>ence</span></h1><p class="tagline" data-i18n="tagline">When scent meets sentence</p></div>
+      <div class="hero-illustrations" aria-hidden="true"><div class="quill-art"><img src="assets/quill-paper.svg" alt=""></div><div class="hero-art"><div class="hero-art-design"><img src="assets/botanical.svg" alt=""><div class="bottle"><div class="bottle-cap"></div><div class="bottle-neck"></div><div class="bottle-body"><div class="bottle-label">SCENT<span>ence</span><small>EAU DE LANGUAGE</small><i>EN · 中</i></div></div></div><span class="art-label">NOTES OF FRAGRANCE</span></div></div>
+      </div><div class="hero-details"><p class="hero-copy" data-i18n="intro">A scent, two languages. Explore how fragrance becomes words—and how those words travel between English and Chinese.</p><div class="hero-meta"><span data-i18n="entries500">500 entries</span><b>·</b><span data-i18n="brands4">4 fragrance houses</span><b>·</b><span data-i18n="languagePairLabel">EN/TC</span></div></div>
+    </section>
+    <div id="view-content"></div>
+  </main>
+  <footer><a class="wordmark" href="?"><span>SCENT</span><span>ence</span></a><p data-i18n="footer">A study of fragrance in translation. Source wording belongs to its respective brands.</p><a href="SCENTence-corpus.xlsx" download data-i18n="original">Original workbook</a></footer>
+  <dialog id="context-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><h2 id="dialog-title"></h2><button id="close-dialog" data-i18n="close">Close</button></div><div id="dialog-body"></div></dialog>
+  <div id="toast" role="status"></div>
+  <noscript>This explorer needs JavaScript. The original corpus is available in the workbook linked below.</noscript>
+</body></html>
